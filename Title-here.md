@@ -7,6 +7,7 @@ Authors:
 <Developer 3 name> (<developer3@csu.fullerton.edu>)
 
 <Minh Nguyen> (<minhnguyenandrew@csu.fullerton.edu>)
+
 Background and motivation
 
 <Discuss any background or motivation for the project. For example, what problem do you see and how does your application attempt to address it.>
