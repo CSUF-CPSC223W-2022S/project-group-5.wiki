@@ -5,6 +5,7 @@ Authors:
 <Developer 1 name> (<developer1@csu.fullerton.edu>)
 <Developer 2 name> (<developer2@csu.fullerton.edu>)
 <Developer 3 name> (<developer3@csu.fullerton.edu>)
+
 <Minh Nguyen> (<minhnguyenandrew@csu.fullerton.edu>)
 Background and motivation
 
