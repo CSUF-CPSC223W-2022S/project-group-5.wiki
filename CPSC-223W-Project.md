@@ -1,9 +1,9 @@
 # Project Title
 Authors:
-1. Developer 1 name (developer1@csu.fullerton.edu)
+1. Minh Nguyen (minhnguyenandrew@csu.fullerton.edu)
 2. Developer 2 name (developer2@csu.fullerton.edu)
 3. Developer 3 name (developer3@csu.fullerton.edu)
-4. Minh Nguyen (minhnguyenandrew@csu.fullerton.edu)
+4. Developer 4 name (developer3@csu.fullerton.edu)
 
 ## Background and motivation
 Discuss any background or motivation for the project. For example, what problem do you see and how does your application attempt to address it.
