@@ -7,10 +7,10 @@ Authors:
 
 
 ## Background and motivation
-    Social media is a part of our daily lives. The world is happening at a rapid rate and social media allows us to be connected to the world. Reddit and its sub-forums provide us with news, memes, tutorials, etc. We want to make an app that allows for easier access to Reddit while being simple and intuitive, especially for users browsing on their phones.
+Social media is a part of our daily lives. The world is happening at a rapid rate and social media allows us to be connected to the world. Reddit and its sub-forums provide us with news, memes, tutorials, etc. We want to make an app that allows for easier access to Reddit while being simple and intuitive, especially for users browsing on their phones.
 
 ### Summary
-    The app shall be an iOS app that allows users to access Reddit with a more intuitive UI. The app shall focus on users who simply want to view contents (lurk) without much participation.
+The app shall be an iOS app that allows users to access Reddit with a more intuitive UI. The app shall focus on users who simply want to view contents (lurk) without much participation.
 
 ## Features
 1. David Santana - Connecting Reddit to the app itself
