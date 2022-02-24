@@ -1,19 +1,20 @@
-# Project Title
+# Reddit Lurk
 Authors:
-1. Developer 1 name (developer1@csu.fullerton.edu)
-2. Developer 2 name (developer2@csu.fullerton.edu)
-3. Developer 3 name (developer3@csu.fullerton.edu)
-4. Developer 4 name (developer4@csu.fullerton.edu)
+1. Minh Nguyen (minhnguyenandrew@csu.fullerton.edu)
+2. Nhan Mac (nmac@csu.fullerton.edu)
+3. David Santana (davidsant409@csu.fullerton.edu)
+4. Andy Garcia (<developer4@csu.fullerton.edu>)
+
 
 ## Background and motivation
-Discuss any background or motivation for the project. For example, what problem do you see and how does your application attempt to address it.
+    Social media is a part of our daily lives. The world is happening at a rapid rate and social media allows us to be connected to the world. Reddit and its sub-forums provide us with news, memes, tutorials, etc. We want to make an app that allows for easier access to Reddit while being simple and intuitive, especially for users browsing on their phones.
 
 ### Summary
-Provide a 1-3 sentence description of the project here.
+    The app shall be an iOS app that allows users to access Reddit with a more intuitive UI. The app shall focus on users who simply want to view contents (lurk) without much participation.
 
 ## Features
-1. Feature 1 (Developer Name) - Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
-2. Feature 2 (Developer Name) - Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
-3. Feature 3 (Developer Name) - Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
-4. Feature 4 (Developer Name) - Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
-5. Feature n (Developer Name) - Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
+1. David Santana - Connecting Reddit to the app itself
+2. Andy Garcia - Authentication features such as logging in to the users’ Reddit account
+3. Minh Nguyen - UI Designs
+4. Nhan Mac - Posting and commenting on Feed
+5. All Developers - Preferences for in-app features: This feature is about preferences such as light/dark mode, font size, accessibility mode, view mode, etc.
