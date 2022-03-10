@@ -31,11 +31,9 @@ Note: Some feature are more complex/bigger in size compared to others.
 ## Progress
 ### Check-in 2
 #### Minh Nguyen:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
-
+Added map kit, some basic structures, and tests
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
-I created some basic maps and connections to set up the map. I'll be implementing one building and its map with the complete UI (user shall access from apple map that's zoom in to CSUF campus)
+1. I created some basic maps and connections to set up the map. I'll be implementing one building and its map with the complete UI (user shall access from apple map that's zoom in to CSUF campus)
 
 #### Developer 2 name:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
