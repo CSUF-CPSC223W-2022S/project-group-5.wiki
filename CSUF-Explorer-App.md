@@ -27,3 +27,31 @@ Note: Some feature are more complex/bigger in size compared to others.
 5. David Santana | Amenities Reviews: This feature is to provide a list of the anemities CSUF offers. Some amenities are TSU, gym, bookstore, etc. The basic information shall include menu/anemity's website link, operation hours, and description of the place (more info are always welcome).
 
 6. Developer Name | Expanded options beyond CSUF: Some food and amenities places are very close to CSUF but it is not part of the campus. These places includes PLAYlive Nation, 85 degrees, Target, etc. These extra info can be added to their respective features to make the app more "featureful". The expanded area should be kept to walkable distance (Anything across the street from CSUF). 
+
+## Progress
+### Check-in 2
+#### Minh Nguyen:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+I created some basic maps and connections to set up the map. I'll be implementing one building and its map with the complete UI (user shall access from apple map that's zoom in to CSUF campus)
+
+#### Developer 2 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 3 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 4 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
